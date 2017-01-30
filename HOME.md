@@ -1,5 +1,3 @@
-###ITEC4860 RMP PROJECT
----
 ##TODO
 
 >Terrible project.
