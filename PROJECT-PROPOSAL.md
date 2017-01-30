@@ -1,5 +1,4 @@
 ##Project Team
----
 - Wes McDorman (Coding, Project Management)  
 - Dale Burke (Coding, Project Management)  
 - Matthew Thompson (Testing)  
