@@ -2,7 +2,7 @@
 All members have varying degrees of JavaScript experience.
 
 - Wes McDorman (Coding, Project Management)  
-> Wes would like to learn to be close to the code and become better at programming. Wes is familiar with AJAX and jQuery, but only a small amount; Wes would like to learn more.  
+> Wes would like to learn to be close to the code and become better at programming. Wes is familiar with AJAX and jQuery, but only a small amount; he would like to learn more.  
 
 - Dale Burke (Coding, Project Management)  
 > Dale has a fair amount of experience with HTML/CSS, and would like to gain more familiarity with JavaScript through a hands-on project. Dale sees developing a Chrome extension as a great learning opportunity involving practically applicable skills.  
