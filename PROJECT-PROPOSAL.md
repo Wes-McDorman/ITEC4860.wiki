@@ -10,7 +10,7 @@
 > Team members hope to gain a better grasp of JavaScript, Google Chrome extension development, and QA activities over the course of this project. A functioning final product will be presented at CREATE prior to the end of the semester.  
   
 ##Development
-- [Cloud9](https://c9.io/) will be utilized as our primary IDE, in concert with GitHub (this repository)  
+- [Cloud9](https://c9.io/) will be utilized as our primary IDE, in concert with GitHub ([this repository](https://github.com/Wes-McDorman/ITEC4860))  
 - Project will primarily be coded in JavaScript, utilizing the jQuery library  
 - Similar projects, namely [ASU Professor Ratings](http://asuprofessorratings.com/) and [W&M RateMyProfessor](https://github.com/newOnahtaN/WMRateMyProfessorChromeExtension) may be used for guidance as to how this project might be structured  
 - [RMP-API](https://www.npmjs.com/package/rmp-api) will be implemented to fetch instructor information from [RateMyProfessors](https://www.ratemyprofessors.com/)  
@@ -18,7 +18,7 @@
 - Final project may be distributed on the [Chrome Web Store](https://chrome.google.com/webstore/category/extensions); barring this, project will be distributed on a GitHub Pages site associated with this repository  
   
 ##Project Mock-up (BASIC)
-###INSERTMOCKUPHERE  
+![Mock-up](DBurkeGGC.github.io/pictures/Mockup.png)  
   
 ##Testing
 - Testing will take place from the earliest available opportunity until project completion  
