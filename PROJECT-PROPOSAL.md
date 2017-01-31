@@ -24,6 +24,11 @@ All members have varying degrees of JavaScript experience.
 - Code will be documented to an acceptable standard, with additional documentation to be published on [this wiki](https://github.com/Wes-McDorman/ITEC4860/wiki)  
 - Final project may be distributed on the [Chrome Web Store](https://chrome.google.com/webstore/category/extensions); barring this, project will be distributed on a GitHub Pages site associated with this repository  
   
+##Features
+- Basic version will display inline ratings next to associated faculty names in GGC Banner  
+- Future versions include colorized ratings for easy identification, roll-over detail statistics, and link to original content on RateMyProfessors  
+- Additional features may include a user-defined sort  
+  
 ##Project Mock-up (BASIC)
 ![Mock-up](http://dburkeggc.github.io/pictures/Mockup.png)  
   
