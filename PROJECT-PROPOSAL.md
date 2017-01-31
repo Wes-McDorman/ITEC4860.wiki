@@ -26,7 +26,7 @@ All members have varying degrees of JavaScript experience.
   
 ##Features
 - Basic version will display inline ratings next to associated faculty names in GGC Banner  
-- Future versions include colorized ratings for easy identification, roll-over detail statistics, and link to original content on RateMyProfessors  
+- Future versions include styled and colorized ratings for easy identification, roll-over detail statistics, and link to original content on RateMyProfessors  
 - Additional features may include a user-defined sort  
   
 ##Project Mock-up (BASIC)
