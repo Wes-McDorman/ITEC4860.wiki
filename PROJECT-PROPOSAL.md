@@ -11,10 +11,10 @@ All members have varying degrees of JavaScript experience.
 > Matt is interested in developing his skills in QA and testing on a JavaScript-based project.  
   
 ##Project Overview
-> Chrome extension for GGC Banner. Displays inline RateMyProfessor statistics for associated faculty members when appropriate page is loaded. Intended to reduce student time spent when attempting to match RateMyProfessor statistics with names.  
+Chrome extension for GGC Banner. Displays inline RateMyProfessor statistics for associated faculty members when appropriate page is loaded. Intended to reduce student time spent when attempting to match RateMyProfessor statistics with names.  
   
 ##Project Goals
-> Team members hope to gain a better grasp of JavaScript, Google Chrome extension development, and QA activities over the course of this project. A functioning final product will be presented at CREATE prior to the end of the semester.  
+Team members hope to gain a better grasp of JavaScript, Google Chrome extension development, and QA activities over the course of this project. A functioning final product will be presented at CREATE prior to the end of the semester.  
   
 ##Development
 - [Cloud9](https://c9.io/) will be utilized as our primary IDE, in concert with GitHub ([this repository](https://github.com/Wes-McDorman/ITEC4860))  
