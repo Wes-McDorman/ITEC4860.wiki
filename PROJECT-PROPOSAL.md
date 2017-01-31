@@ -26,14 +26,14 @@
 - Alpha and beta testing (at STaRS) will be performed (when applicable), using student volunteers
   
 ##Timeline (SUBJECT TO CHANGE)
-Jan 30: Development environment established, basic research on Chrome extensions
-Feb 6: Continue research on relevant JavaScript techniques, establishment of basic project framework, testing framework set up for future use  
-Feb 13: Prototype and test minimal project functionality (page editing)  
-Feb 20: Attempt integration of RMP-API  
-Feb 27 & 6: Integration of RMP-API, basic testing  
-Mar 13: Refinement (cell colorization), testing & debugging  
-Mar 20 & 27: Additional CSS styling, modify functionality (pop-up display)  
-Apr 3: Testing & debugging  
-Apr 11: STaRS student testing, compile feedback & suggestions  
-Apr 17: Adjust project based on feedback  
-Apr 24: Project finalization  
+- Jan 30: Development environment established, basic research on Chrome extensions
+- Feb 6: Continue research on relevant JavaScript techniques, establishment of basic project framework, testing framework set up for future use  
+- Feb 13: Prototype and test minimal project functionality (page editing)  
+- Feb 20: Attempt integration of RMP-API  
+- Feb 27 & 6: Integration of RMP-API, basic testing  
+- Mar 13: Refinement (cell colorization), testing & debugging  
+- Mar 20 & 27: Additional CSS styling, modify functionality (pop-up display)  
+- Apr 3: Testing & debugging  
+- Apr 11: STaRS student testing, compile feedback & suggestions  
+- Apr 17: Adjust project based on feedback  
+- Apr 24: Project finalization  
