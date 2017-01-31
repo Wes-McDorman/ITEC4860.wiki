@@ -1,4 +1,6 @@
 ##Project Team
+All members have varying degrees of JavaScript experience.
+
 - Wes McDorman (Coding, Project Management)  
 > Wes would like to learn to be close to the code and become better at programming. Wes is familiar with AJAX and jQuery, but only a small amount; Wes would like to learn more.  
 
@@ -7,8 +9,6 @@
 
 - Matthew Thompson (Coding, Testing)  
 > Matt is interested in developing his skills in QA and testing on a JavaScript-based project.  
-
-All members have varying degrees of JavaScript experience.
   
 ##Project Overview
 > Chrome extension for GGC Banner. Displays inline RateMyProfessor statistics for associated faculty members when appropriate page is loaded. Intended to reduce student time spent when attempting to match RateMyProfessor statistics with names.  
