@@ -18,7 +18,7 @@
 - Final project may be distributed on the [Chrome Web Store](https://chrome.google.com/webstore/category/extensions); barring this, project will be distributed on a GitHub Pages site associated with this repository  
   
 ##Project Mock-up (BASIC)
-![Mock-up](DBurkeGGC.github.io/pictures/Mockup.png)  
+![Mock-up](http://dburkeggc.github.io/pictures/Mockup.png)  
   
 ##Testing
 - Testing will take place from the earliest available opportunity until project completion  
