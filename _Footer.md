@@ -1,1 +1,1 @@
-I hate you.
+Footer brought to you by Tic Tac, Fruit Adventure.
