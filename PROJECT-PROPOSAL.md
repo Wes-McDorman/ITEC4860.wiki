@@ -1,7 +1,39 @@
 ##Project Team
 - Wes McDorman (Coding, Project Management)  
 - Dale Burke (Coding, Project Management)  
-- Matthew Thompson (Testing)  
+- Matthew Thompson (Coding, Testing)  
   
 ##Project Overview
-> Chrome extension for GGC Banner. Displays inline RateMyProfessor statistics for associated faculty members when appropriate page is loaded. Intended to reduce student time spent when attempting to match RateMyProfessor statistics with names.
+> Chrome extension for GGC Banner. Displays inline RateMyProfessor statistics for associated faculty members when appropriate page is loaded. Intended to reduce student time spent when attempting to match RateMyProfessor statistics with names.  
+  
+##Project Goals
+> Team members hope to gain a better grasp of JavaScript, Google Chrome extension development, and QA activities over the course of this project. A functioning final product will be presented at CREATE prior to the end of the semester.  
+  
+##Development
+- [Cloud9](https://c9.io/) will be utilized as our primary IDE, in concert with GitHub (this repository)  
+- Project will primarily be coded in JavaScript, utilizing the jQuery library  
+- Similar projects, namely [ASU Professor Ratings](http://asuprofessorratings.com/) and [W&M RateMyProfessor](https://github.com/newOnahtaN/WMRateMyProfessorChromeExtension) may be used for guidance as to how this project might be structured  
+- [RMP-API](https://www.npmjs.com/package/rmp-api) will be implemented to fetch instructor information from [RateMyProfessors](https://www.ratemyprofessors.com/)  
+- Code will be documented to an acceptable standard, with additional documentation to be published on [this wiki](https://github.com/Wes-McDorman/ITEC4860/wiki)  
+- Final project may be distributed on the [Chrome Web Store](https://chrome.google.com/webstore/category/extensions); barring this, project will be distributed on a GitHub Pages site associated with this repository  
+  
+##Project Mock-up (BASIC)
+###INSERTMOCKUPHERE  
+  
+##Testing
+- Testing will take place from the earliest available opportunity until project completion  
+- Jasmine will be used as the primary testing framework
+- Alpha and beta testing (at STaRS) will be performed (when applicable), using student volunteers
+  
+##Timeline (SUBJECT TO CHANGE)
+Jan 30: Development environment established, basic research on Chrome extensions
+Feb 6: Continue research on relevant JavaScript techniques, establishment of basic project framework, testing framework set up for future use  
+Feb 13: Prototype and test minimal project functionality (page editing)  
+Feb 20: Attempt integration of RMP-API  
+Feb 27 & 6: Integration of RMP-API, basic testing  
+Mar 13: Refinement (cell colorization), testing & debugging  
+Mar 20 & 27: Additional CSS styling, modify functionality (pop-up display)  
+Apr 3: Testing & debugging  
+Apr 11: STaRS student testing, compile feedback & suggestions  
+Apr 17: Adjust project based on feedback  
+Apr 24: Project finalization  
