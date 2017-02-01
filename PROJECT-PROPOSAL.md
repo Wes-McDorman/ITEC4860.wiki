@@ -8,7 +8,7 @@ All members have varying degrees of JavaScript experience.
 > Dale has a fair amount of experience with HTML/CSS, and would like to gain more familiarity with JavaScript through a hands-on project. Dale sees developing a Chrome extension as a great learning opportunity involving practically applicable skills.  
 
 - Matthew Thompson (Coding, Testing)  
-> Matt is interested in developing his skills in QA and testing on a JavaScript-based project.  
+> Matt is interested in developing his skills in QA and testing on a JavaScript-based project. He will be using jasmine for the system testing for this project.   
   
 ##Project Overview
 Chrome extension for GGC Banner. Displays inline RateMyProfessor statistics for associated faculty members when appropriate page is loaded. Intended to reduce student time spent when attempting to match RateMyProfessor statistics with names.  
