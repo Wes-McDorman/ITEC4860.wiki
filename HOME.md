@@ -1,5 +1,6 @@
 ##TODO
 
->Terrible project.
->Terrible implementation.
->Terrible grade.
+>Update Wiki.
+>Integrate RateMyProf API.
+>Expand functionality.
+>Let a little scope creep happen...
