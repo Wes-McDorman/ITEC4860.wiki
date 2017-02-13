@@ -11,8 +11,8 @@ All members have varying degrees of JavaScript experience.
 > Matt is interested in developing his skills in QA and testing on a JavaScript-based project. He will be using Jasmine for the system testing of this project.  
   
 ##Alternate Team(s)
-TEAM 1: Wes (Coding, Project Management), Dale (Coding, Project Management), Matt (Coding, Testing)
-TEAM 2: Wes (Coding, Project Management), Dale (Coding, Testing)
+TEAM 1: Wes (Coding, Project Management), Dale (Coding, Project Management), Matt (Coding, Testing)  
+TEAM 2: Wes (Coding, Project Management), Dale (Coding, Testing)  
 TEAM 3: Wes (Coding, Project Management), Matt (Coding, Testing)  
   
 ##Project Overview
