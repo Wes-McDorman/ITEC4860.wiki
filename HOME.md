@@ -5,6 +5,11 @@
 >Expand functionality.
 >Let a little scope creep happen...
 
+  * Make a client-side listener for messages sent
+  * Make said listener generate a xhttp request to our server thingy
+  * Set up server thingy to receive and process stuff, and spit back a JSON formatted string of relevant data
+  * split it up / put in relevant areas of the banner page
+
 ##updates 
 * 2017-02-13
   * Page manipulation
